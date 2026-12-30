@@ -7,7 +7,7 @@ Frontend engineer with full-stack experience, drawn to complex problems and thou
 ### A little about me
 
 - **4+ years** of experience building web applications
-- Mostly working with **React**, **TypeScript** and **JavaScript**
+- My day-to-day toolkit includes React, TypeScript and JavaScript.
 - Interested in thoughtful UI, frontend architecture and good UX
 - Currently building personal projects and exploring new ideas
 
@@ -40,7 +40,7 @@ A case study on building a platform to configure, manage and deploy voice AI wor
 <sub>React · TypeScript · Zustand · WebRTC</sub>
 
 **[Within](https://sinchana-ms.vercel.app/work/within)** *(in development)*<br />
-A private-first cycle wellness companion, built with React and TypeScript.<br />
+A local-first cycle wellness companion designed to help users understand their cycle, track patterns, and plan their day.<br />
 <sub>React · TypeScript · Dexie</sub>
 
 ### Find me elsewhere
