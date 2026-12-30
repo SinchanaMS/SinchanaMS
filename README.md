@@ -1,16 +1,52 @@
-## Hi there 👋
+# Hey, I'm Sinchana 👋
 
-<!--
-**SinchanaMS/SinchanaMS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend engineer with full-stack experience, drawn to complex problems and thoughtful solutions. I enjoy building intuitive interfaces, figuring out what's happening under the hood, and making the little details count. ✨
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### A little about me
+
+- **4+ years** of experience building web applications
+- Mostly working with **React**, **TypeScript** and **JavaScript**
+- Interested in thoughtful UI, frontend architecture and good UX
+- Currently building personal projects and exploring new ideas
+
+### Tech I work with
+
+**Frontend**
+
+`JavaScript` `TypeScript` `React` `Next.js` `HTML5` `CSS3` `Redux` `Zustand` `React Query` `CSS Modules` `Styled Components` `Tailwind CSS` `AG Grid` `Storybook`
+
+**Backend & Data**
+
+`Node.js` `Express.js` `Python` `FastAPI` `REST APIs` `SQL` `PostgreSQL` `Amazon Athena` `Metabase`
+
+**Cloud & Real-time**
+
+`AWS (S3, CloudFront, AppConfig)` `WebSockets` `Server-Sent Events (SSE)` `WebRTC` `Sentry`
+
+**Engineering**
+
+`Frontend Architecture` `API Integration` `Responsive Design` `Performance Optimization` `Data Visualisation` `RBAC` `Multi-tenant Systems` `SEO`
+
+**Tooling**
+
+`Git` `Vite`
+
+### Projects
+
+**[Voice AI Configuration Platform](https://sinchana-ms.vercel.app/work/voice-ai-platform)**<br />
+A case study on building a platform to configure, manage and deploy voice AI workflows.<br />
+<sub>React · TypeScript · Zustand · WebRTC</sub>
+
+**[Within](https://sinchana-ms.vercel.app/work/within)** *(in development)*<br />
+A private-first cycle wellness companion, built with React and TypeScript.<br />
+<sub>React · TypeScript · Dexie</sub>
+
+### Find me elsewhere
+
+[Portfolio](https://sinchana-ms.vercel.app) · [LinkedIn](https://www.linkedin.com/in/sinchana-ms/)
+
+---
+
+<p align="center"><i>Building, learning, and figuring things out one commit at a time.</i></p>
